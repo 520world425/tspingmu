@@ -1,0 +1,110 @@
+/* led-stats.css */
+.led-stats-container {
+    background-color: #f5f5f5;
+    border-radius: 8px;
+    padding: 10px;
+    margin: 0 0 5px 0;
+    border: 1px solid rgba(200, 200, 200, 0.8);
+    box-shadow: 0 0 15px rgba(0, 0, 0, 0.1);
+}
+
+.led-title {
+    color: #333333;
+    text-align: center;
+    margin-bottom: 5px;
+    margin-top: 5px;
+    text-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+}
+
+.led-stats-grid {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 5px;
+}
+
+.led-stats-grid1 {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 5px;
+}
+
+.led-stat-item {
+    background-color: #ffffff;
+    border-radius: 6px;
+    padding: 8px 5px;
+    text-align: center;
+    border: 1px solid rgba(200, 200, 200, 0.8);
+    min-width: 0;
+}
+
+.led-stat-label {
+    color: #333333;
+    font-size: 0.9rem;
+    margin-bottom: 8px;
+    display: block;
+    font-family: LEDFont;
+}
+
+.led-stat-value {
+    font-family: LEDFont;
+    font-size: 1.3rem;
+    color: #333333;
+    text-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+}
+
+/* 不同统计项的颜色区分 */
+.led-total .led-stat-value {
+    color: #333333;
+    text-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+}
+
+.led-male .led-stat-value {
+    color: #333333;
+    text-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+}
+
+.led-female .led-stat-value {
+    color: #333333;
+    text-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+}
+
+.led-party .led-stat-value {
+    color: #333333;
+    text-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+}
+
+/* 绩效评分LED样式 */
+.led-performance-high .led-stat-value {
+    color: #333333;
+    text-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+}
+
+.led-performance-medium .led-stat-value {
+    color: #333333;
+    text-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+}
+
+.led-performance-low .led-stat-value {
+    color: #333333;
+    text-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+}
+/* 学历统计LED样式 */
+.led-education-master .led-stat-value {
+    color: #333333;
+    text-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+}
+
+.led-education-bachelor .led-stat-value {
+    color: #333333;
+    text-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+}
+
+.led-education-college .led-stat-value {
+    color: #333333;
+    text-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+}
+
+.led-education-other .led-stat-value {
+    color: #333333;
+    text-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+}

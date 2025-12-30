@@ -1,0 +1,167 @@
+/* 图表网格容器 */
+.chart-grid-container {
+    display: flex;
+    height: 100%;
+    width: 100%;
+    overflow: hidden; /* 隐藏超出容器的内容 */
+    background-color: #f5f5f5;
+}
+
+/* 左侧列：占50%宽度，垂直布局 */
+.chart-left-column {
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+    height: 100%;
+    min-height: 0; /* 允许内容缩小到容器大小以下 */
+}
+
+/* 右侧列：占50%宽度 */
+.chart-right-column {
+    flex: 1;
+    height: 100%;
+    min-height: 0; /* 允许内容缩小到容器大小以下 */
+}
+
+/* 图表容器样式 - 确保能等比例缩放 */
+.chart-container {
+    flex: 1;
+    height: 100%;
+    display: flex;
+    flex-direction: column;
+    box-sizing: border-box;
+    min-height: 0; /* 关键：允许内容缩小 */
+    border-radius: 6px;
+    border: 1px solid rgba(200, 200, 200, 0.8);
+    padding: 10px;
+    box-shadow: 0 0 15px rgba(0, 0, 0, 0.1);
+    background-color: #f5f5f5;
+}
+.chart-container h3 {
+    font-size: 14px;
+    margin-bottom: 1px;
+    color: #333333;
+    text-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+}
+
+/* 饼图容器 */
+.pie-chart {
+    display: flex;
+    flex-direction: column;
+    flex: 1;
+    min-height: 0;
+}
+.pie-chart1 {
+    display: flex;
+    flex-direction: column;
+    flex: 1;
+    min-height: 0;
+}
+
+/* 图表标题 */
+.chart-container h3 {
+    margin: 0 0 10px 0;
+    font-size: clamp(14px, 2vw, 18px); /* 响应式字体大小 */
+    text-align: center;
+    font-family: LEDFont;
+}
+
+/* 图表画布容器 - 关键的缩放控制 */
+.chart-wrapper {
+    flex: 1;
+    position: relative;
+    min-height: 138px;
+}
+.chart-wrapper canvas {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100% !important;
+    height: 100% !important;
+    object-fit: contain; /* 保持比例并完整显示 */
+}
+
+.chart-wrapper1 {
+    flex: 1;
+    position: relative;
+    min-height: 270px;
+}
+
+.chart-wrapper1 canvas {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100% !important;
+    height: 100% !important;
+    object-fit: contain; /* 保持比例并完整显示 */
+}
+
+/* 图例样式 */
+.chart-legend {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 4px;
+    margin-top: 4px;
+}
+
+.legend-item {
+    display: flex;
+    align-items: center;
+    gap: 4px;
+    font-size: 10px; /* 响应式图例文字 */
+    color: #333333;
+    font-family: LEDFont;
+}
+
+.legend-color {
+    width: 10px;
+    height: 10px;
+    border-radius: 50%;
+}
+
+.chart-legend1 {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 4px;
+    margin-top: 4px;
+}
+
+.legend1-item {
+    display: flex;
+    align-items: center;
+    gap: 4px;
+    font-size: 12px; /* 响应式图例文字 */
+    color: #333333;
+    font-family: LEDFont;
+}
+.legend2-item {
+    display: flex;
+    align-items: center;
+    gap: 4px;
+    font-size: 10px; /* 响应式图例文字 */
+    color: #333333;
+    font-family: LEDFont;
+}
+
+.legend1-color {
+    width: 10px;
+    height: 10px;
+    border-radius: 50%;
+}
+.legend2-color {
+    width: 8px;
+    height: 8px;
+    border-radius: 50%;
+}
+/* 响应式调整 - 小屏幕优化 */
+@media (max-width: 768px) {
+    .chart-grid-container {
+        flex-direction: column;
+    }
+
+    .chart-left-column {
+        flex-direction: row;
+    }
+}

@@ -1,0 +1,41 @@
+/* 加载状态 */
+.loading {
+    padding: 20px;
+    text-align: center;
+    font-size: 16px;
+    color: #333333;
+    background-color: #ffffff;
+    border: 1px solid rgba(200, 200, 200, 0.8);
+    border-radius: 8px;
+    margin: 10px;
+    font-family: LEDFont;
+}
+
+/* 错误提示 */
+.error {
+    padding: 20px;
+    text-align: center;
+    font-size: 16px;
+    color: #ff0000;
+    background: #12122b;
+    border: 1px solid rgba(255, 0, 0, 0.5);
+    border-radius: 4px;
+    margin: 20px;
+    text-shadow: 0 0 10px rgba(255, 0, 0, 0.7);
+    font-family: LEDFont;
+}
+
+/* 无数据状态 */
+.no-data {
+    padding: 40px;
+    text-align: center;
+    color: #333333;
+    font-size: 16px;
+    background-color: #ffffff;
+    height: 100%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    box-sizing: border-box;
+    font-family: LEDFont;
+}

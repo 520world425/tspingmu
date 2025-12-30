@@ -1,0 +1,152 @@
+.inspection-container {
+    height: 100%;
+    display: flex;
+    flex-direction: column;
+    border-radius: 6px;
+    padding: 10px;
+}
+
+.inspection-container h3 {
+    color: #333333;
+    text-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+    text-align: center;
+    margin-top: 0;
+    font-family: LEDFont;
+}
+
+.scrollable-table {
+    flex: 1;
+    overflow: hidden; /* 隐藏滚动条 */
+    position: relative;
+    border-radius: 4px;
+    background-color: #ffffff;
+}
+
+.inspection-table {
+    width: 100%;
+    border-collapse: collapse;
+}
+
+.inspection-table th,
+.inspection-table td {
+    padding: 12px 15px;
+    text-align: center;
+    border: none;
+    color: #333333;
+    font-family: LEDFont;
+}
+
+.inspection-table th {
+    background-color: #e0e0e0;
+    font-weight: bold;
+    position: sticky;
+    top: 0;
+    z-index: 1;
+}
+
+.inspection-table .normal {
+    color: #006600;
+    text-shadow: 0 0 10px rgba(0, 102, 0, 0.3);
+}
+
+.inspection-table .abnormal {
+    color: #cc0000;
+    text-shadow: 0 0 10px rgba(204, 0, 0, 0.3);
+}
+
+.scroll-content {
+    height: auto;
+}
+
+.inspection-table tbody tr:hover {
+    background-color: inherit !important;
+    color: inherit !important;
+    cursor: default !important;
+}
+
+.inspection-table tbody tr td:hover {
+    background-color: inherit !important;
+    color: inherit !important;
+}
+
+/* 超支项目滚动表单样式 */
+.overspend-container {
+    height: 80%;
+    display: flex;
+    flex-direction: column;
+    border-radius: 6px;
+    padding: 10px;
+    background-color: #f5f5f5;
+}
+
+.overspend-container h3 {
+    color: #333333;
+    text-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+    text-align: center;
+    margin-top: 0;
+    font-family: LEDFont;
+}
+
+.scrollable-overspend-table {
+    flex: 1;
+    overflow: hidden;
+    position: relative;
+    padding: 0;
+    background-color: #ffffff;
+}
+
+.overspend-table {
+    width: 100%;
+    border-collapse: collapse;
+    table-layout: fixed;
+}
+
+.overspend-table th:nth-child(1),
+.overspend-table td:nth-child(1) {
+    width: 70%;
+    padding: 12px 15px;
+    text-align: center;
+    border: none;
+    font-family: LEDFont;
+}
+
+.overspend-table th:nth-child(2),
+.overspend-table td:nth-child(2) {
+    width: 30%;
+    padding: 12px 15px;
+    text-align: center;
+    border: none;
+    font-family: LEDFont;
+}
+
+.overspend-table th,
+.overspend-table td {
+    width: 100%;
+    padding: 12px 15px;
+    text-align: center;
+    border: none;
+}
+
+.overspend-table th {
+    background-color: #e0e0e0;
+    font-weight: bold;
+    position: sticky;
+    top: 0;
+    z-index: 1;
+    font-family: LEDFont;
+}
+
+.overspend-scroll-content {
+    width: 100%;
+}
+
+.overspend {
+    color: #cc0000;
+    font-weight: bold;
+    text-shadow: 0 0 10px rgba(204, 0, 0, 0.3);
+}
+
+.not-overspend {
+    color: #006600;
+    text-shadow: 0 0 10px rgba(0, 102, 0, 0.3);
+}

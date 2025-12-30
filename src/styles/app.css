@@ -1,0 +1,92 @@
+/* 导入其他样式文件 */
+@import './header-styles.css';
+@import './chart-styles.css';
+@import './state-styles.css';
+@import './bar-style.css';
+@import './table-style.css';
+@import './led-stats.css';
+@import './social-security-chart.css';
+@import './led-display.css';
+
+/* 根容器样式 */
+.performance-dashboard {
+    width: 100%;
+    height: 100%;
+    padding: 0;
+    box-sizing: border-box;
+    overflow: hidden;
+    background-color: #f5f5f5; /* 统一深色背景 */
+}
+
+/* 数据容器样式 */
+.data-container {
+    padding: 0;
+    text-align: center;
+}
+
+/* 2x2网格布局 - 无滚动 */
+.grid-container {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    grid-template-rows: repeat(2, 1fr);
+    gap: 10px;
+    height: calc(100vh - 55px);
+    box-sizing: border-box;
+    padding: 10px;
+    background-color: #f5f5f5;
+}
+
+.grid-item {
+    padding: 10px;
+    border-radius: 8px;
+    background-color: #ffffff;
+    border: 1px solid rgba(200, 200, 200, 0.8);
+    box-shadow: 0 0 15px rgba(0, 0, 0, 0.1);
+    box-sizing: border-box;
+    overflow: hidden;
+}
+
+/* 图表网格容器 - 紧凑排列无滚动 */
+.chart-grid {
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+    height: 100%;
+    justify-content: space-between; /* 均匀分配空间 */
+}
+
+/* 响应式调整 */
+@media (max-width: 1200px) {
+    .grid-container {
+        gap: 10px;
+    }
+}
+
+@media (max-width: 768px) {
+    .grid-item {
+        padding: 10px;
+    }
+}
+
+/* 新增分割容器样式 */
+.split-container {
+    display: flex;
+    width: 100%;
+}
+
+.split-left, .split-right {
+    width: 50%;
+    height: 100%;
+    padding: 10px;
+    box-sizing: border-box;
+    display: flex; /* 新增：让子元素（社保容器）使用 flex 布局 */
+    flex-direction: column; /* 垂直排列标题、图表、图例 */
+    background-color: #f5f5f5;
+}
+
+.split-up, .split-down {
+    width: 100%;
+    height: 50%;
+    box-sizing: border-box;
+    padding: 10px;
+}
